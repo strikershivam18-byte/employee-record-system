@@ -1,5 +1,4 @@
 // Employee Record Searching System
-// Concepts: BST, Binary Search, Linear Search
 #include <iostream>
 #include <vector>
 #include <string>
